@@ -1,0 +1,16 @@
+{
+	"name": "ADFtestcbclass",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "cdb01a87-8e29-4437-ba32-1bc26f149767",
+		"tenantId": "7fe5537c-b7d2-440f-a47b-0cd23556333d"
+	}
+}
