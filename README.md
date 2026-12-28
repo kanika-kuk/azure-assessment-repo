@@ -3,13 +3,15 @@
 This project implements assessment from session 11 
 
 ## Linked service
-LS_azure_assessment - Created and tested the connection. Screenshot attached
+LS_azure_assessment - Created and tested the connection. 
+Screenshot attached
 
 
 ## Datasets
 
- `ds_source` - Points to raw/hotel.csv
- `ds_sink` - points to bronze foler
+ - `ds_source` - Points to raw/hotel.csv
+ - `ds_sink` - points to bronze folder
+ 
  Attached screenshot for only hotel file being copied to bronze folder
 
 ## Copy pipeline
