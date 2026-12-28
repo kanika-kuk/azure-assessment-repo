@@ -1,0 +1,23 @@
+{
+	"name": "ds_stretch_activity_folder",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_azure_assessment",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"folderPath": "stretch_activity",
+				"fileSystem": "staynest"
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": []
+	}
+}
